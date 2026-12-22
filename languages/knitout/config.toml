@@ -1,0 +1,4 @@
+name = "Knitout"
+grammar = "knitout"
+path_suffixes = ["knitout", "k"]
+line_comments = [";"]
